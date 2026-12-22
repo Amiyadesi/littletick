@@ -1,0 +1,30 @@
+{
+  "name": "littletick",
+  "private": true,
+  "version": "0.1.0",
+  "description": "LittleTick · 小小待办 — 轻量级桌面常驻注意力与任务管理工具",
+  "license": "LicenseRef-MITNC-1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 1420 --strictPort",
+    "build": "svelte-check --tsconfig ./tsconfig.json && vite build",
+    "check": "svelte-check --tsconfig ./tsconfig.json",
+    "test": "vitest run",
+    "tauri": "tauri",
+    "build:desktop": "tauri build",
+    "test:rust": "cargo test --workspace --exclude littletick-desktop"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2.8.0",
+    "@tauri-apps/plugin-dialog": "^2.9.0",
+    "svelte": "^5.38.7"
+  },
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "^6.2.1",
+    "@tauri-apps/cli": "^2.12.1",
+    "svelte-check": "^4.3.1",
+    "typescript": "^5.9.2",
+    "vite": "^7.1.7",
+    "vitest": "^4.1.11"
+  }
+}

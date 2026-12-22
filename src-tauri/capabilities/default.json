@@ -1,0 +1,23 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Scoped permissions for LittleTick capsule, popup, and manager windows",
+  "windows": ["capsule", "popup", "manager"],
+  "permissions": [
+    "core:default",
+    "core:event:default",
+    "core:window:allow-show",
+    "core:window:allow-hide",
+    "core:window:allow-close",
+    "core:window:allow-set-focus",
+    "core:window:allow-set-position",
+    "core:window:allow-set-size",
+    "core:window:allow-set-always-on-top",
+    "core:window:allow-outer-position",
+    "core:window:allow-inner-position",
+    "core:window:allow-scale-factor",
+    "dialog:default",
+    "notification:default",
+    "global-shortcut:default"
+  ]
+}

@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build outputs
+dist/
+target/
+src-tauri/target/
+src-tauri/gen/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local runtime & backups (never commit user databases)
+*.db
+*.db-wal
+*.db-shm
+*.corrupt-*
+backups/
+.env
+.env.*
+
+# Logs & temporary files
+*.log
+*.tmp
+test-results/
+playwright-report/

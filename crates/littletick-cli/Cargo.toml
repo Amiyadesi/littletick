@@ -1,0 +1,17 @@
+[package]
+name = "littletick-cli"
+version.workspace = true
+edition.workspace = true
+license-file.workspace = true
+authors.workspace = true
+description = "CLI sharing the same local SQLite database as LittleTick desktop"
+
+[[bin]]
+name = "littletick"
+path = "src/main.rs"
+
+[dependencies]
+littletick-core.workspace = true
+clap.workspace = true
+chrono.workspace = true
+serde_json.workspace = true
